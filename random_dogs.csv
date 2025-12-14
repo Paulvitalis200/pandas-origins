@@ -1,0 +1,51 @@
+dog_id,name,breed,age_years,weight_kg,color,vaccinated
+1,Rocky,German Shepherd,2,35.1,Gray,No
+2,Max,German Shepherd,7,7.1,Black,Yes
+3,Daisy,Bulldog,0,9.1,Golden,No
+4,Bailey,Beagle,0,20.0,Golden,No
+5,Buddy,Golden Retriever,0,7.4,Golden,Yes
+6,Rocky,Bulldog,0,37.0,Spotted,No
+7,Lucy,Golden Retriever,0,12.3,Black,No
+8,Luna,Labrador Retriever,4,26.2,Black,Yes
+9,Charlie,Poodle,15,31.2,Gray,No
+10,Rocky,German Shepherd,11,27.0,Black,Yes
+11,Buddy,Labrador Retriever,11,38.0,Black,No
+12,Lucy,Poodle,3,21.6,Golden,Yes
+13,Lucy,Bulldog,2,10.2,Golden,No
+14,Lucy,Golden Retriever,9,4.7,White,No
+15,Rocky,Labrador Retriever,6,26.5,Spotted,Yes
+16,Lucy,Labrador Retriever,2,11.7,Golden,No
+17,Bailey,Beagle,12,4.7,White,No
+18,Bailey,Poodle,5,26.8,Golden,Yes
+19,Luna,Bulldog,6,41.1,Golden,Yes
+20,Daisy,Bulldog,1,22.4,Black,No
+21,Daisy,Beagle,9,7.9,Golden,Yes
+22,Milo,Rottweiler,14,13.1,Gray,Yes
+23,Bella,Beagle,2,18.8,Gray,No
+24,Bella,Labrador Retriever,1,32.4,Golden,No
+25,Charlie,German Shepherd,3,17.8,White,Yes
+26,Charlie,Golden Retriever,0,6.8,Brown,No
+27,Bella,Poodle,0,32.1,Black,Yes
+28,Buddy,Bulldog,5,39.8,Spotted,No
+29,Bailey,Beagle,7,23.6,Brown,Yes
+30,Bella,Beagle,14,33.5,Spotted,No
+31,Bailey,Poodle,12,34.1,Black,Yes
+32,Luna,Rottweiler,2,27.6,Brown,No
+33,Buddy,Bulldog,10,41.7,White,Yes
+34,Milo,Bulldog,1,7.3,Golden,No
+35,Luna,German Shepherd,8,41.4,Golden,No
+36,Milo,Beagle,14,40.3,White,Yes
+37,Buddy,Beagle,9,27.4,Black,No
+38,Lucy,German Shepherd,12,7.6,Gray,Yes
+39,Lucy,Golden Retriever,0,37.5,Black,Yes
+40,Bailey,Labrador Retriever,7,7.5,White,Yes
+41,Buddy,Beagle,0,19.9,Brown,Yes
+42,Luna,Poodle,2,22.1,Spotted,No
+43,Max,Poodle,6,12.6,Black,Yes
+44,Max,Labrador Retriever,6,35.7,Spotted,Yes
+45,Milo,Beagle,2,32.1,Brown,No
+46,Luna,Golden Retriever,9,19.7,Black,No
+47,Buddy,Golden Retriever,13,24.5,Golden,Yes
+48,Milo,German Shepherd,3,14.3,White,No
+49,Rocky,Rottweiler,13,19.6,Spotted,No
+50,Bailey,Poodle,6,18.1,White,No
